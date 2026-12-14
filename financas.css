@@ -1,0 +1,53 @@
+/* Finanças: complementa ../styles.css (mesmo visual do app de alimentação) */
+
+.mes-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.mes-nav button { background: var(--campo); border: 1px solid var(--borda); border-radius: 999px; width: 40px; height: 40px; cursor: pointer; font-size: 18px; }
+.mes-nav strong { font-family: var(--titulo); font-size: 18px; text-transform: capitalize; }
+
+.placar { gap: 6px; }
+.placar .rotulo { margin: 0; font-size: 13px; color: var(--texto-2); }
+.placar .numero { margin: 0; font-family: var(--titulo); font-size: 38px; line-height: 44px; font-weight: 700; }
+.placar.falta { background: var(--vermelho-claro); border-color: var(--vermelho-borda); }
+.placar.falta .numero { color: var(--vermelho); }
+.placar.sobra { background: var(--verde-claro); border-color: var(--verde-borda); }
+.placar.sobra .numero { color: var(--verde); }
+.placar .cenario { margin: 0; font-size: 14px; color: var(--texto); }
+
+.conta-linhas { list-style: none; margin: 0; padding: 0; font-size: 14px; }
+.conta-linhas li { display: flex; justify-content: space-between; padding: 6px 0; border-bottom: 1px solid var(--linha); }
+.conta-linhas li:last-child { border-bottom: 0; font-weight: 700; }
+.conta-linhas .menos { color: var(--vermelho); }
+.conta-linhas .mais { color: var(--verde); }
+
+.item { display: flex; align-items: center; gap: 12px; min-height: 56px; padding: 8px 0; border-bottom: 1px solid var(--linha); cursor: pointer; }
+.item:last-child { border-bottom: 0; }
+.item .marca { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; background: #5B6660; }
+.item .marca.vencida { background: var(--vermelho); }
+.item .marca.breve { background: var(--laranja); }
+.item .marca.pago { background: var(--verde); }
+.item .corpo { flex: 1; min-width: 0; }
+.item .nome { font-size: 15px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.item .detalhe { font-size: 12px; color: var(--texto-2); }
+.item .detalhe .vencida { color: var(--vermelho); font-weight: 600; }
+.item .valor { font-size: 15px; font-weight: 600; white-space: nowrap; text-align: right; }
+.item .valor small { display: block; font-size: 11px; font-weight: 500; color: var(--texto-2); }
+.item.pago .nome, .item.pago .valor { color: var(--texto-3); text-decoration: line-through; }
+.item.entrada .valor { color: var(--verde); }
+
+.envelope .topo-env { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.envelope .topo-env strong { font-size: 16px; }
+.barra { height: 10px; border-radius: 5px; background: var(--campo); overflow: hidden; }
+.barra span { display: block; height: 100%; background: var(--verde); border-radius: 5px; }
+.barra.estourou span { background: var(--vermelho); }
+
+.dono { display: inline-block; font-size: 11px; font-weight: 600; border-radius: 999px; padding: 1px 8px; margin-left: 6px; background: var(--campo); color: var(--texto-2); }
+
+#folha { border: 0; padding: 0; margin: auto auto 0; width: 100%; max-width: 560px; max-height: 92vh; background: var(--cartao); color: var(--texto); border-radius: 20px 20px 0 0; }
+#folha::backdrop { background: rgba(0, 0, 0, .6); }
+#folha-corpo { padding: 20px 20px calc(env(safe-area-inset-bottom) + 20px); display: flex; flex-direction: column; gap: 12px; }
+#folha h3 { margin: 0; font-family: var(--titulo); font-size: 20px; }
+.segmento { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
+.segmento button { min-height: 40px; border-radius: 10px; border: 1px solid var(--borda); background: var(--campo); cursor: pointer; font-size: 14px; }
+.segmento button[aria-pressed="true"] { background: var(--verde); border-color: var(--verde); color: var(--sobre-verde); font-weight: 600; }
+.botao.perigo { background: var(--vermelho-claro); color: var(--vermelho); border: 1px solid var(--vermelho-borda); }
+.fab { position: fixed; right: 20px; bottom: calc(env(safe-area-inset-bottom) + 84px); width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--verde); color: var(--sobre-verde); font-size: 30px; line-height: 1; box-shadow: 0 6px 20px rgba(0,0,0,.4); cursor: pointer; }
